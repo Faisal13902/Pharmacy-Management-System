@@ -1,0 +1,14 @@
+E:\C# project\PMS_sln\PMS\bin\Debug\PMS.exe.config
+E:\C# project\PMS_sln\PMS\bin\Debug\PMS.exe
+E:\C# project\PMS_sln\PMS\bin\Debug\PMS.pdb
+E:\C# project\PMS_sln\PMS\obj\Debug\PMS.csproj.AssemblyReference.cache
+E:\C# project\PMS_sln\PMS\obj\Debug\PMS.Properties.Resources.resources
+E:\C# project\PMS_sln\PMS\obj\Debug\PMS.csproj.GenerateResource.cache
+E:\C# project\PMS_sln\PMS\obj\Debug\PMS.csproj.CoreCompileInputs.cache
+E:\C# project\PMS_sln\PMS\obj\Debug\PMS.exe
+E:\C# project\PMS_sln\PMS\obj\Debug\PMS.pdb
+E:\C# project\PMS_sln\PMS\obj\Debug\PMS.LogIn.resources
+E:\C# project\PMS_sln\PMS\obj\Debug\PMS.Registration.resources
+E:\C# project\PMS_sln\PMS\obj\Debug\PMS.home.resources
+E:\C# project\PMS_sln\PMS\obj\Debug\PMS.Manage.resources
+E:\C# project\PMS_sln\PMS\obj\Debug\PMS.Profile.resources
