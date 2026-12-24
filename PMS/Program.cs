@@ -1,4 +1,5 @@
-﻿using System;
+﻿using PMS_Cashier;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
@@ -16,7 +17,7 @@ namespace PMS
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new LogIn());
+            Application.Run(new frmCashierDashboard());
         }
     }
 }

@@ -1,33 +1,81 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\C# project\\PMS_sln\\",
+  "WorkspaceRootPath": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|e:\\c# project\\pms_sln\\pms\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\pms\\cashierdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\cashierdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|e:\\c# project\\pms_sln\\pms\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\pms\\cashierdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\cashierdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|e:\\c# project\\pms_sln\\pms\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\pms\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|e:\\c# project\\pms_sln\\pms\\manage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\manage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|E:\\C# project\\PMS_sln\\pms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|E:\\C# project\\PMS_sln\\pms\\formregi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\pms\\formregi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\formregi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|E:\\C# project\\PMS_sln\\pms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\pms\\supplyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\supplyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\pms\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\pms\\manage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\manage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\pms\\userlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\userlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\pms\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\pms\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\pms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\pms\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\pms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\pms\\cashierdashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\cashierdashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\pms\\userlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\userlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\pms\\supplyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\supplyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\pms\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\pms\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\pms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2F9BDDC6-5695-4B66-972B-BE6F0A723EE8}|PMS\\PMS.csproj|solutionrelative:pms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -38,99 +86,246 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 6,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Profile.cs",
-              "DocumentMoniker": "E:\\C# project\\PMS_sln\\PMS\\Profile.cs",
-              "RelativeDocumentMoniker": "PMS\\Profile.cs",
-              "ToolTip": "E:\\C# project\\PMS_sln\\PMS\\Profile.cs",
-              "RelativeToolTip": "PMS\\Profile.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAgwB4AAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-23T03:35:47.012Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Profile.cs [Design]",
-              "DocumentMoniker": "E:\\C# project\\PMS_sln\\PMS\\Profile.cs",
-              "RelativeDocumentMoniker": "PMS\\Profile.cs",
-              "ToolTip": "E:\\C# project\\PMS_sln\\PMS\\Profile.cs [Design]",
-              "RelativeToolTip": "PMS\\Profile.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-23T02:10:32.616Z",
-              "EditorCaption": " [Design]",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Manage.cs [Design]",
-              "DocumentMoniker": "E:\\C# project\\PMS_sln\\PMS\\Manage.cs",
-              "RelativeDocumentMoniker": "PMS\\Manage.cs",
-              "ToolTip": "E:\\C# project\\PMS_sln\\PMS\\Manage.cs [Design]",
-              "RelativeToolTip": "PMS\\Manage.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-23T01:37:56.394Z",
-              "EditorCaption": " [Design]",
-              "OwnerCaption": "%2"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "home.cs [Design]",
-              "DocumentMoniker": "E:\\C# project\\PMS_sln\\PMS\\home.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\home.cs",
               "RelativeDocumentMoniker": "PMS\\home.cs",
-              "ToolTip": "E:\\C# project\\PMS_sln\\PMS\\home.cs [Design]",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\home.cs [Design]",
               "RelativeToolTip": "PMS\\home.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-23T00:11:16.137Z",
-              "EditorCaption": " [Design]",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "FormRegi.cs [Design]",
-              "DocumentMoniker": "E:\\C# project\\PMS_sln\\PMS\\FormRegi.cs",
-              "RelativeDocumentMoniker": "PMS\\FormRegi.cs",
-              "ToolTip": "E:\\C# project\\PMS_sln\\PMS\\FormRegi.cs [Design]",
-              "RelativeToolTip": "PMS\\FormRegi.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T15:24:30.074Z",
-              "EditorCaption": " [Design]",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "E:\\C# project\\PMS_sln\\PMS\\Form1.cs",
-              "RelativeDocumentMoniker": "PMS\\Form1.cs",
-              "ToolTip": "E:\\C# project\\PMS_sln\\PMS\\Form1.cs [Design]",
-              "RelativeToolTip": "PMS\\Form1.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T14:16:11.777Z",
-              "EditorCaption": " [Design]",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "Form1.cs",
-              "DocumentMoniker": "E:\\C# project\\PMS_sln\\PMS\\Form1.cs",
+              "Title": "Manage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\Manage.cs",
+              "RelativeDocumentMoniker": "PMS\\Manage.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\Manage.cs [Design]",
+              "RelativeToolTip": "PMS\\Manage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T01:37:56.394Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Profile.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\Profile.cs",
+              "RelativeDocumentMoniker": "PMS\\Profile.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\Profile.cs [Design]",
+              "RelativeToolTip": "PMS\\Profile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T02:10:32.616Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "supplyinfo.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\supplyinfo.cs",
+              "RelativeDocumentMoniker": "PMS\\supplyinfo.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\supplyinfo.cs [Design]",
+              "RelativeToolTip": "PMS\\supplyinfo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T04:44:55.113Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Transaction.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\Transaction.cs",
+              "RelativeDocumentMoniker": "PMS\\Transaction.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\Transaction.cs [Design]",
+              "RelativeToolTip": "PMS\\Transaction.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T04:46:20.435Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "userlist.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\userlist.cs",
+              "RelativeDocumentMoniker": "PMS\\userlist.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\userlist.cs [Design]",
+              "RelativeToolTip": "PMS\\userlist.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T04:47:43.182Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CashierDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\CashierDashboard.cs",
+              "RelativeDocumentMoniker": "PMS\\CashierDashboard.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\CashierDashboard.cs [Design]",
+              "RelativeToolTip": "PMS\\CashierDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T18:08:35.388Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CashierDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\CashierDashboard.cs",
+              "RelativeDocumentMoniker": "PMS\\CashierDashboard.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\CashierDashboard.cs",
+              "RelativeToolTip": "PMS\\CashierDashboard.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwBsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:58:36.377Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormRegi.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\FormRegi.cs",
+              "RelativeDocumentMoniker": "PMS\\FormRegi.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\FormRegi.cs [Design]",
+              "RelativeToolTip": "PMS\\FormRegi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T15:24:30.074Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "admindashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\admindashboard.cs",
+              "RelativeDocumentMoniker": "PMS\\admindashboard.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\admindashboard.cs [Design]",
+              "RelativeToolTip": "PMS\\admindashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T04:34:46.366Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\Form1.cs",
               "RelativeDocumentMoniker": "PMS\\Form1.cs",
-              "ToolTip": "E:\\C# project\\PMS_sln\\PMS\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\Form1.cs [Design]",
+              "RelativeToolTip": "PMS\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T14:16:11.777Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\Transaction.cs",
+              "RelativeDocumentMoniker": "PMS\\Transaction.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\Transaction.cs",
+              "RelativeToolTip": "PMS\\Transaction.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T04:51:56.147Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\Program.cs",
+              "RelativeDocumentMoniker": "PMS\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\Program.cs",
+              "RelativeToolTip": "PMS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:58:50.247Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CashierDashboard.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\CashierDashboard.Designer.cs",
+              "RelativeDocumentMoniker": "PMS\\CashierDashboard.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\CashierDashboard.Designer.cs",
+              "RelativeToolTip": "PMS\\CashierDashboard.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T20:00:23.6Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "userlist.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\userlist.cs",
+              "RelativeDocumentMoniker": "PMS\\userlist.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\userlist.cs",
+              "RelativeToolTip": "PMS\\userlist.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAgwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T04:52:50.614Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "supplyinfo.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\supplyinfo.cs",
+              "RelativeDocumentMoniker": "PMS\\supplyinfo.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\supplyinfo.cs",
+              "RelativeToolTip": "PMS\\supplyinfo.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T04:52:39.622Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "admindashboard.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\admindashboard.cs",
+              "RelativeDocumentMoniker": "PMS\\admindashboard.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\admindashboard.cs",
+              "RelativeToolTip": "PMS\\admindashboard.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAxwC0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T04:49:37.911Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Profile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\Profile.cs",
+              "RelativeDocumentMoniker": "PMS\\Profile.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\Profile.cs",
+              "RelativeToolTip": "PMS\\Profile.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T03:35:47.012Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\Form1.cs",
+              "RelativeDocumentMoniker": "PMS\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\OOP 2\\project\\gitproject\\Pharmacy-Management-System\\PMS\\Form1.cs",
               "RelativeToolTip": "PMS\\Form1.cs",
               "ViewState": "AgIAABAAAAAAAAAAAAAzwB4AAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-22T14:16:57.557Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]
