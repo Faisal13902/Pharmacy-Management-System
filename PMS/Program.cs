@@ -17,7 +17,7 @@ namespace PMS
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new frmCashierDashboard());
+            Application.Run(new LogIn());
         }
     }
 }
