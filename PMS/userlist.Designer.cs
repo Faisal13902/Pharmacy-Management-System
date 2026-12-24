@@ -65,6 +65,7 @@
             this.btnuseradd.TabIndex = 29;
             this.btnuseradd.Text = "Add";
             this.btnuseradd.UseVisualStyleBackColor = false;
+            this.btnuseradd.Click += new System.EventHandler(this.btnuseradd_Click);
             // 
             // btnback
             // 
@@ -177,10 +178,10 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Modern No. 20", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.Location = new System.Drawing.Point(358, 40);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(148, 34);
+            this.label1.Size = new System.Drawing.Size(155, 37);
             this.label1.TabIndex = 16;
             this.label1.Text = "User Info";
             // 

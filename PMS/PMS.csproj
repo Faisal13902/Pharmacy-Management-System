@@ -90,6 +90,36 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="supplierdashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="supplierdashboard.Designer.cs">
+      <DependentUpon>supplierdashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="suppliermedicines.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="suppliermedicines.Designer.cs">
+      <DependentUpon>suppliermedicines.cs</DependentUpon>
+    </Compile>
+    <Compile Include="supplierorder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="supplierorder.Designer.cs">
+      <DependentUpon>supplierorder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="supplierpayments.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="supplierpayments.Designer.cs">
+      <DependentUpon>supplierpayments.cs</DependentUpon>
+    </Compile>
+    <Compile Include="supplierprofile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="supplierprofile.Designer.cs">
+      <DependentUpon>supplierprofile.cs</DependentUpon>
+    </Compile>
     <Compile Include="supplyinfo.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -138,6 +168,12 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="supplierdashboard.resx">
+      <DependentUpon>supplierdashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="supplierpayments.resx">
+      <DependentUpon>supplierpayments.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="supplyinfo.resx">
       <DependentUpon>supplyinfo.cs</DependentUpon>
     </EmbeddedResource>

@@ -45,5 +45,12 @@ namespace PMS
             ul.Show();
             this.Hide();
         }
+
+        private void btnlogout_Click(object sender, EventArgs e)
+        {
+            LogIn log = new LogIn();
+            log.Show();
+            this.Hide();
+        }
     }
 }

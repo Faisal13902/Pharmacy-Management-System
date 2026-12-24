@@ -55,18 +55,18 @@
             this.panel1.Controls.Add(this.lblappname);
             this.panel1.Controls.Add(this.piclogo);
             this.panel1.Location = new System.Drawing.Point(0, 0);
+            this.panel1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(437, 669);
+            this.panel1.Size = new System.Drawing.Size(328, 544);
             this.panel1.TabIndex = 0;
             // 
             // label1
             // 
             this.label1.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.White;
-            this.label1.Location = new System.Drawing.Point(16, 351);
-            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label1.Location = new System.Drawing.Point(12, 285);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(361, 21);
+            this.label1.Size = new System.Drawing.Size(271, 17);
             this.label1.TabIndex = 5;
             this.label1.Text = "Your Trusted Pharmacy Management Partner.";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -75,10 +75,9 @@
             // 
             this.lblappname.Font = new System.Drawing.Font("Segoe UI", 27.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblappname.ForeColor = System.Drawing.Color.White;
-            this.lblappname.Location = new System.Drawing.Point(37, 289);
-            this.lblappname.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblappname.Location = new System.Drawing.Point(28, 235);
             this.lblappname.Name = "lblappname";
-            this.lblappname.Size = new System.Drawing.Size(340, 62);
+            this.lblappname.Size = new System.Drawing.Size(255, 50);
             this.lblappname.TabIndex = 4;
             this.lblappname.Text = "Deen Pharma";
             this.lblappname.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -87,10 +86,9 @@
             // 
             this.piclogo.ErrorImage = null;
             this.piclogo.Image = ((System.Drawing.Image)(resources.GetObject("piclogo.Image")));
-            this.piclogo.Location = new System.Drawing.Point(142, 191);
-            this.piclogo.Margin = new System.Windows.Forms.Padding(4);
+            this.piclogo.Location = new System.Drawing.Point(106, 155);
             this.piclogo.Name = "piclogo";
-            this.piclogo.Size = new System.Drawing.Size(85, 79);
+            this.piclogo.Size = new System.Drawing.Size(64, 64);
             this.piclogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.piclogo.TabIndex = 3;
             this.piclogo.TabStop = false;
@@ -108,39 +106,38 @@
             this.panel2.Controls.Add(this.lbluname);
             this.panel2.Controls.Add(this.lbltitle);
             this.panel2.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.panel2.Location = new System.Drawing.Point(410, 0);
+            this.panel2.Location = new System.Drawing.Point(308, 0);
+            this.panel2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(1003, 715);
+            this.panel2.Size = new System.Drawing.Size(752, 581);
             this.panel2.TabIndex = 1;
+            this.panel2.Paint += new System.Windows.Forms.PaintEventHandler(this.panel2_Paint);
             // 
             // lblerrorpass
             // 
             this.lblerrorpass.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblerrorpass.ForeColor = System.Drawing.Color.Red;
-            this.lblerrorpass.Location = new System.Drawing.Point(101, 328);
-            this.lblerrorpass.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblerrorpass.Location = new System.Drawing.Point(76, 266);
             this.lblerrorpass.Name = "lblerrorpass";
-            this.lblerrorpass.Size = new System.Drawing.Size(467, 20);
+            this.lblerrorpass.Size = new System.Drawing.Size(350, 16);
             this.lblerrorpass.TabIndex = 23;
             // 
             // lblerroruname
             // 
             this.lblerroruname.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblerroruname.ForeColor = System.Drawing.Color.Red;
-            this.lblerroruname.Location = new System.Drawing.Point(101, 243);
-            this.lblerroruname.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblerroruname.Location = new System.Drawing.Point(76, 197);
             this.lblerroruname.Name = "lblerroruname";
-            this.lblerroruname.Size = new System.Drawing.Size(467, 16);
+            this.lblerroruname.Size = new System.Drawing.Size(350, 13);
             this.lblerroruname.TabIndex = 22;
             // 
             // lnknew
             // 
             this.lnknew.AutoSize = true;
             this.lnknew.Font = new System.Drawing.Font("Microsoft YaHei UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lnknew.Location = new System.Drawing.Point(233, 394);
-            this.lnknew.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lnknew.Location = new System.Drawing.Point(175, 320);
             this.lnknew.Name = "lnknew";
-            this.lnknew.Size = new System.Drawing.Size(207, 23);
+            this.lnknew.Size = new System.Drawing.Size(170, 20);
             this.lnknew.TabIndex = 21;
             this.lnknew.TabStop = true;
             this.lnknew.Text = "New user? Register here";
@@ -152,10 +149,9 @@
             this.btnlogin.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnlogin.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnlogin.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.btnlogin.Location = new System.Drawing.Point(101, 460);
-            this.btnlogin.Margin = new System.Windows.Forms.Padding(4);
+            this.btnlogin.Location = new System.Drawing.Point(76, 374);
             this.btnlogin.Name = "btnlogin";
-            this.btnlogin.Size = new System.Drawing.Size(467, 55);
+            this.btnlogin.Size = new System.Drawing.Size(350, 45);
             this.btnlogin.TabIndex = 20;
             this.btnlogin.Text = "Login";
             this.btnlogin.UseVisualStyleBackColor = false;
@@ -164,30 +160,27 @@
             // txtpass
             // 
             this.txtpass.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtpass.Location = new System.Drawing.Point(101, 294);
-            this.txtpass.Margin = new System.Windows.Forms.Padding(4);
+            this.txtpass.Location = new System.Drawing.Point(76, 239);
             this.txtpass.Name = "txtpass";
-            this.txtpass.Size = new System.Drawing.Size(465, 32);
+            this.txtpass.Size = new System.Drawing.Size(350, 27);
             this.txtpass.TabIndex = 19;
             this.txtpass.UseSystemPasswordChar = true;
             // 
             // txtuname
             // 
             this.txtuname.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtuname.Location = new System.Drawing.Point(101, 207);
-            this.txtuname.Margin = new System.Windows.Forms.Padding(4);
+            this.txtuname.Location = new System.Drawing.Point(76, 168);
             this.txtuname.Name = "txtuname";
-            this.txtuname.Size = new System.Drawing.Size(465, 32);
+            this.txtuname.Size = new System.Drawing.Size(350, 27);
             this.txtuname.TabIndex = 18;
             // 
             // lblpass
             // 
             this.lblpass.AutoSize = true;
             this.lblpass.Font = new System.Drawing.Font("Segoe UI", 9F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblpass.Location = new System.Drawing.Point(101, 263);
-            this.lblpass.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblpass.Location = new System.Drawing.Point(76, 214);
             this.lblpass.Name = "lblpass";
-            this.lblpass.Size = new System.Drawing.Size(77, 20);
+            this.lblpass.Size = new System.Drawing.Size(61, 15);
             this.lblpass.TabIndex = 17;
             this.lblpass.Text = "Password";
             // 
@@ -195,10 +188,9 @@
             // 
             this.lbluname.AutoSize = true;
             this.lbluname.Font = new System.Drawing.Font("Segoe UI", 9F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbluname.Location = new System.Drawing.Point(101, 177);
-            this.lbluname.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbluname.Location = new System.Drawing.Point(76, 144);
             this.lbluname.Name = "lbluname";
-            this.lbluname.Size = new System.Drawing.Size(81, 20);
+            this.lbluname.Size = new System.Drawing.Size(63, 15);
             this.lbluname.TabIndex = 16;
             this.lbluname.Text = "Username";
             // 
@@ -206,21 +198,21 @@
             // 
             this.lbltitle.AutoSize = true;
             this.lbltitle.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbltitle.Location = new System.Drawing.Point(101, 91);
-            this.lbltitle.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbltitle.Location = new System.Drawing.Point(76, 74);
             this.lbltitle.Name = "lbltitle";
-            this.lbltitle.Size = new System.Drawing.Size(325, 41);
+            this.lbltitle.Size = new System.Drawing.Size(267, 32);
             this.lbltitle.TabIndex = 15;
             this.lbltitle.Text = "Login to your account";
             this.lbltitle.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // LogIn
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1032, 668);
+            this.ClientSize = new System.Drawing.Size(774, 543);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
+            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "LogIn";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Form1";

@@ -51,6 +51,7 @@
             this.btnback.TabIndex = 23;
             this.btnback.Text = "Back";
             this.btnback.UseVisualStyleBackColor = false;
+            this.btnback.Click += new System.EventHandler(this.btnback_Click);
             // 
             // btnremove
             // 
@@ -85,6 +86,7 @@
             this.tbmname.Name = "tbmname";
             this.tbmname.Size = new System.Drawing.Size(115, 20);
             this.tbmname.TabIndex = 19;
+            this.tbmname.TextChanged += new System.EventHandler(this.tbmname_TextChanged);
             // 
             // label3
             // 
@@ -117,10 +119,10 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Modern No. 20", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.Location = new System.Drawing.Point(256, 33);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(296, 36);
+            this.label1.Size = new System.Drawing.Size(312, 39);
             this.label1.TabIndex = 15;
             this.label1.Text = "Medicine Quantity";
             // 

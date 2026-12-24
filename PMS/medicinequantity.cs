@@ -16,5 +16,17 @@ namespace PMS
         {
             InitializeComponent();
         }
+
+        private void tbmname_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnback_Click(object sender, EventArgs e)
+        {
+            admindashboard h = new admindashboard();
+            h.Show();
+            this.Hide();
+        }
     }
 }

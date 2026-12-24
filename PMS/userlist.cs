@@ -58,5 +58,10 @@ namespace PMS
         {
 
         }
+
+        private void btnuseradd_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

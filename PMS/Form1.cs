@@ -31,6 +31,11 @@ namespace PMS
             this.Hide();
         }
 
+        private void panel2_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
         private void btnlogin_Click(object sender, EventArgs e)
         {
             lblerrorpass.Text = lblerroruname.Text = "";
@@ -49,6 +54,11 @@ namespace PMS
             }
             else
                 MessageBox.Show(txtuname.Text + '\n' + txtpass.Text);
+
+
+            //add database user check query here;
+
+            
 
 
             home h = new home();
